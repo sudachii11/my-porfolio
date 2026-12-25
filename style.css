@@ -261,7 +261,7 @@ a {
 .section-tag {
   display: inline-block;
   font-family: var(--font-mono);
-  font-size: 0.76rem;
+  font-size: 0.90rem;
   color: var(--crimson);
   margin-bottom: 8px;
 }
