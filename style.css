@@ -5,21 +5,21 @@
    ========================================================================== */
 
 :root {
-  --bg: #fdfcfb;
-  --bg-surface: #ffffff;
-  --bg-warm: #f8f5f2;
-  --border: rgba(123, 13, 30, 0.12);
-  --border-strong: rgba(123, 13, 30, 0.25);
+  --bg: #1B1111;
+  --bg-surface: #281D1D;
+  --bg-warm: #231919;
+  --border: #564242;
+  --border-strong: #6E5454;
 
-  --burgundy: #6d0b1a;
-  --crimson: #d62839;
-  --rose: #f26a8d;
-  --blush: #f79bb4;
-  --ice: #c9ecf2;
+  --burgundy: #FFB3B4;
+  --crimson: #FFB3B4;
+  --rose: #FFB3B4;
+  --blush: #F2DEDD;
+  --ice: #C9ECF2;
 
-  --text-primary: #1a1113;
-  --text-secondary: #4e3f43;
-  --text-muted: #7d6b70;
+  --text-primary: #F2DEDD;
+  --text-secondary: #DCC0BF;
+  --text-muted: #B89A99;
 
   --font-serif: "Instrument Serif", Georgia, serif;
   --font-sans: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
@@ -43,12 +43,23 @@ html {
 }
 
 body {
-  background-color: var(--bg);
   color: var(--text-primary);
   font-family: var(--font-sans);
   font-size: 16px;
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
+}
+
+.bg-burgundy-studio {
+  background-color: #1B1111;
+  background-image:
+    radial-gradient(circle at 85% 8%, rgba(162, 59, 67, 0.24) 0%, rgba(27, 17, 17, 0) 42%),
+    radial-gradient(circle at 12% 38%, rgba(26, 77, 84, 0.14) 0%, rgba(27, 17, 17, 0) 38%),
+    radial-gradient(circle at 82% 72%, rgba(162, 59, 67, 0.16) 0%, rgba(27, 17, 17, 0) 40%),
+    linear-gradient(to right, rgba(220, 192, 191, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(220, 192, 191, 0.045) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 100% 100%, 48px 48px, 48px 48px;
+  background-attachment: fixed;
 }
 
 a {
@@ -68,7 +79,7 @@ a {
   position: sticky;
   top: 0;
   z-index: 50;
-  background: rgba(253, 252, 251, 0.92);
+  background: rgba(27, 17, 17, 0.88);
   backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--border);
 }
@@ -227,14 +238,14 @@ a {
 }
 
 .btn-primary {
-  background-color: var(--burgundy);
-  color: #ffffff;
-  border: 1px solid var(--burgundy);
+  background-color: #FFB3B4;
+  color: #1B1111;
+  border: 1px solid #FFB3B4;
 }
 
 .btn-primary:hover {
-  background-color: var(--crimson);
-  border-color: var(--crimson);
+  background-color: #F2DEDD;
+  border-color: #F2DEDD;
 }
 
 .btn-secondary {
@@ -310,7 +321,7 @@ a {
 }
 
 .featured-media {
-  background: linear-gradient(135deg, #f8f2f3 0%, #f3e6e9 100%);
+  background: #231919;
   padding: 28px;
   display: flex;
   align-items: center;
@@ -580,7 +591,7 @@ a {
 }
 
 .exp-sidebar {
-  background: #fcf5f6;
+  background: #231919;
   border-right: 1px solid var(--border);
   padding: 28px;
   display: flex;
@@ -725,7 +736,7 @@ a {
 }
 
 .skill-group--tint {
-  background: #fcf5f6;
+  background: #231919;
 }
 
 .skill-group--full {
@@ -836,7 +847,7 @@ a {
   grid-template-columns: 0.95fr 1.05fr;
   gap: 36px;
   align-items: center;
-  background: linear-gradient(135deg, #ffffff 0%, #fcf5f6 65%, #f4fafb 100%);
+  background: var(--bg-surface);
   border: 1px solid var(--border);
   border-radius: 14px;
   padding: 36px;
@@ -892,7 +903,7 @@ a {
   font-family: var(--font-mono);
   font-size: 0.84rem;
   color: var(--burgundy);
-  background: #fcf5f6;
+  background: #231919;
   border: 1px solid var(--border-strong);
   border-radius: var(--radius-sm);
   padding: 9px 14px;
@@ -910,7 +921,7 @@ a {
 }
 
 .contact-form-box {
-  background: rgba(255, 255, 255, 0.85);
+  background: #231919;
   border: 1px solid var(--border);
   border-radius: 12px;
   padding: 26px;
