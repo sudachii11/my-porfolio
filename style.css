@@ -398,7 +398,7 @@ a {
 .experience-list {
   display: flex;
   flex-direction: column;
-  gap: 24px;
+  gap: 40px;
 }
 
 .experience-card {
