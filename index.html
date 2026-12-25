@@ -81,26 +81,38 @@
         <!-- Projects Section -->
         <section id="projects" class="section">
             <div class="container">
-                <div class="section-header">
-                    <span class="section-tag">01 / Projects</span>
-                    <h2 class="section-title">Selected Work</h2>
+                <div class="section-header projects-header-row">
+                    <div>
+                        <span class="section-tag">01 / Projects</span>
+                        <h2 class="section-title">Selected Work</h2>
+                    </div>
+                    <span class="filter-pill active">All work</span>
                 </div>
 
-                <div class="cards-grid">
-                    <article class="card">
-                        <div class="card-top">
-                            <span class="card-year">2026</span>
-                            <a href="https://betty-threads.com/homepage" target="_blank" rel="noopener noreferrer"
-                                class="card-link" aria-label="View Betty Threads">
-                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                    <line x1="7" y1="17" x2="17" y2="7"></line>
-                                    <polyline points="7 7 17 7 17 17"></polyline>
-                                </svg>
-                            </a>
+                <article class="featured-project">
+                    <div class="featured-media">
+                        <div class="browser-mockup">
+                            <div class="browser-bar">
+                                <span class="browser-dot"></span>
+                                <span class="browser-dot"></span>
+                                <span class="browser-dot"></span>
+                                <span class="browser-url">betty-threads.com/homepage</span>
+                            </div>
+                            <div class="browser-body">
+                                <span class="browser-badge">Capstone Project</span>
+                                <p class="browser-title">Betty Thread Trading</p>
+                                <p class="browser-sub">Inventory, POS &amp; Online Ordering</p>
+                            </div>
                         </div>
-                        <h3 class="card-title">Betty Threads</h3>
-                        <p class="card-desc">
+                    </div>
+
+                    <div class="featured-content">
+                        <div class="featured-meta">
+                            <span>Featured &middot; Web App</span>
+                            <span>2026</span>
+                        </div>
+                        <h3 class="featured-title">Betty Threads</h3>
+                        <p class="featured-desc">
                             Designed and developed a web-based inventory and sales management system with customer
                             product recommendations for Betty Thread Trading.
                         </p>
@@ -109,8 +121,13 @@
                             <span class="tag">JavaScript</span>
                             <span class="tag">Node.js</span>
                         </div>
-                    </article>
-                </div>
+                        <a href="https://betty-threads.com/homepage" target="_blank" rel="noopener noreferrer"
+                            class="featured-link">
+                            View project
+                            <span aria-hidden="true">&rarr;</span>
+                        </a>
+                    </div>
+                </article>
             </div>
         </section>
 
