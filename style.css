@@ -1045,6 +1045,43 @@ a {
   }
 }
 
+/* Multi-Page Subpage Header & Transition */
+main {
+  animation: fadeInPage 0.35s ease;
+}
+
+@keyframes fadeInPage {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.page-section {
+  border-top: none;
+  padding-top: 52px;
+}
+
+.back-home-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  margin-bottom: 24px;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.back-home-link:hover {
+  color: var(--burgundy);
+  transform: translateX(-2px);
+}
+
 /* Responsive */
 @media (max-width: 860px) {
   .hero-grid {

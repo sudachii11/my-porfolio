@@ -23,22 +23,11 @@ if (navToggle && navLinks) {
   });
 }
 
-// Highlight active nav link on scroll
-const sections = document.querySelectorAll("main section[id]");
-const navItems = document.querySelectorAll(".nav-links a");
-
-const observer = new IntersectionObserver(
-  (entries) => {
-    entries.forEach((entry) => {
-      if (entry.isIntersecting) {
-        const id = entry.target.getAttribute("id");
-        navItems.forEach((item) => {
-          item.classList.toggle("active", item.getAttribute("href") === `#${id}`);
-        });
-      }
-    });
-  },
-  { rootMargin: "-40% 0px -55% 0px" }
-);
-
-sections.forEach((section) => observer.observe(section));
+// Highlight active nav link based on current page
+const currentPage = window.location.pathname.split("/").pop() || "index.html";
+document.querySelectorAll(".nav-links a").forEach((item) => {
+  const href = item.getAttribute("href");
+  if (href === currentPage) {
+    item.classList.add("active");
+  }
+});
