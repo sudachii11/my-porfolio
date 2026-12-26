@@ -1015,6 +1015,36 @@ a {
   transform: translateY(-1px);
 }
 
+/* Education — Single Whole Card */
+.education-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 28px 32px;
+}
+
+.education-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.education-header .exp-date-pill {
+  margin-bottom: 0;
+}
+
+@media (max-width: 600px) {
+  .education-card {
+    padding: 22px;
+  }
+
+  .education-header {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
 /* Responsive */
 @media (max-width: 860px) {
   .hero-grid {
