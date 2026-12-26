@@ -322,11 +322,18 @@ a {
 
 .featured-media {
   background: #231919;
-  padding: 28px;
   display: flex;
   align-items: center;
   justify-content: center;
   border-right: 1px solid var(--border);
+  overflow: hidden;
+}
+
+.featured-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
 }
 
 .browser-body {
