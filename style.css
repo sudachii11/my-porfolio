@@ -1062,6 +1062,7 @@ main {
     opacity: 0;
     transform: translateY(6px);
   }
+
   to {
     opacity: 1;
     transform: translateY(0);
@@ -1087,6 +1088,101 @@ main {
 .back-home-link:hover {
   color: var(--burgundy);
   transform: translateX(-2px);
+}
+
+/* Certifications Grid & Card */
+.cert-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 24px;
+}
+
+.cert-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.cert-card:hover {
+  border-color: var(--rose);
+  transform: translateY(-2px);
+}
+
+.cert-media {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  background: var(--bg-warm);
+  border-bottom: 1px solid var(--border);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cert-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.cert-placeholder {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.cert-link-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: rgba(27, 17, 17, 0.82);
+  border: 1px solid var(--border);
+  color: var(--text-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.cert-link-btn:hover {
+  background: var(--burgundy);
+  border-color: var(--burgundy);
+  color: #1B1111;
+}
+
+.cert-body {
+  padding: 22px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.cert-title {
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  font-weight: 400;
+  line-height: 1.2;
+  color: var(--text-primary);
+}
+
+.cert-issuer {
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--burgundy);
+}
+
+.cert-body .exp-date-pill {
+  margin-top: 6px;
+  margin-bottom: 0;
 }
 
 /* Responsive */
