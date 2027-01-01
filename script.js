@@ -31,3 +31,31 @@ document.querySelectorAll(".nav-links a").forEach((item) => {
     item.classList.add("active");
   }
 });
+
+// EmailJS contact form handler (runs on contact.html)
+const contactForm = document.getElementById("contact-form");
+if (contactForm && typeof emailjs !== "undefined") {
+  emailjs.init({
+    publicKey: "fGe5MQSirceFzx6ov",
+  });
+
+  contactForm.addEventListener("submit", function (event) {
+    event.preventDefault();
+
+    const timeInput = document.getElementById("contact-time");
+    if (timeInput) {
+      timeInput.value = new Date().toLocaleString();
+    }
+
+    emailjs
+      .sendForm("service_6gpffkd", "template_8p9qof6", this)
+      .then(() => {
+        alert("Message sent successfully!");
+        this.reset();
+      })
+      .catch((error) => {
+        console.error(error);
+        alert("Failed to send message. Please try again.");
+      });
+  });
+}
