@@ -66,10 +66,8 @@
                         </div>
                     </div>
 
-                    <form class="contact-form-box" action="https://formsubmit.co/isabelagonzales1104@gmail.com"
-                        method="POST">
-                        <input type="hidden" name="_subject" value="New Portfolio Contact Message!" />
-                        <input type="hidden" name="_captcha" value="false" />
+                    <form id="contact-form" class="contact-form-box">
+                        <input type="hidden" name="time" id="contact-time" />
                         <div class="form-row">
                             <label class="form-field">
                                 <span>Name</span>
@@ -126,6 +124,7 @@
         </div>
     </footer>
 
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
     <script src="script.js"></script>
 </body>
 
